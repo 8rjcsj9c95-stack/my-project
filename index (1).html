@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="STUDENT HUB — студенттерге арналған ақпараттық платформа: оқу ресурстары, жаңалықтар және пайдалы кеңестер.">
+  <title>STUDENT HUB — студенттерге арналған платформа</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">🎓 STUDENT <span>HUB</span></a>
+
+      <button class="burger" id="burger" type="button" aria-label="Мәзірді ашу" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link active">Басты бет</a>
+        <a href="#about" class="nav__link">Біз туралы</a>
+        <a href="#features" class="nav__link">Мүмкіндіктер</a>
+        <a href="#news" class="nav__link">Жаңалықтар</a>
+        <a href="#contact" class="nav__link">Байланыс</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="badge">Студенттерге арналған платформа</p>
+          <h1>Білімге апарар жол <span>осы жерден</span> басталады</h1>
+          <p class="hero__text">Оқу материалдары, пайдалы ресурстар, жаңалықтар және студенттік өмір туралы ақпарат — барлығы бір жерде.</p>
+          <div class="hero__buttons">
+            <a href="#features" class="btn btn--primary">Бастау →</a>
+            <a href="#about" class="btn btn--outline">Толығырақ</a>
+          </div>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="image-box">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80" alt="Бірге оқып отырған студенттер">
+          </div>
+          <div class="float-card float-card--top">📚 Оқу ресурстары</div>
+          <div class="float-card float-card--bottom">⏱️ Уақытты басқару</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="image-box about__image reveal">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Ноутбукпен жұмыс істеп отырған студенттер тобы" loading="lazy">
+        </div>
+
+        <div class="reveal">
+          <p class="badge">Біз туралы</p>
+          <h2>Студенттің сенімді көмекшісі</h2>
+          <p>STUDENT HUB-тың мақсаты — студенттерге қажетті ақпаратты жинақтап, оқу процесін жеңіл әрі қызықты ету.</p>
+          <ul class="check-list">
+            <li>Қажетті ақпаратты іздеуге кететін уақытты үнемдейді</li>
+            <li>Оқу үлгерімін жақсартуға көмектеседі</li>
+            <li>Жаңа дағдылар мен мүмкіндіктерді ашады</li>
+            <li>Студенттік өмірге белсенді араласуға шабыттандырады</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">Бізбен байланысу</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section section--light" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="badge">Мүмкіндіктер</p>
+          <h2>Сізге не ұсынамыз?</h2>
+          <p>Оқу мен дамуға қажетті негізгі бағыттар.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="card feature reveal">
+            <div class="feature__icon">📘</div>
+            <h3>Пайдалы материалдар</h3>
+            <p>Конспект жазу, реферат дайындау және емтиханға әзірлену бойынша нұсқаулықтар.</p>
+          </article>
+          <article class="card feature reveal">
+            <div class="feature__icon">💻</div>
+            <h3>Оқу ресурстары</h3>
+            <p>Онлайн курстар, электронды кітапханалар және тіл үйренуге арналған құралдар.</p>
+          </article>
+          <article class="card feature reveal">
+            <div class="feature__icon">📰</div>
+            <h3>Жаңалықтар</h3>
+            <p>Гранттар, байқаулар, тағылымдамалар және студенттік іс-шаралар туралы ақпарат.</p>
+          </article>
+          <article class="card feature reveal">
+            <div class="feature__icon">⏳</div>
+            <h3>Уақытты басқару</h3>
+            <p>Помодоро әдісі, апталық жоспар және басымдықтарды анықтау бойынша кеңестер.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="badge">Жаңалықтар</p>
+          <h2>Студенттерге пайдалы ақпарат</h2>
+          <p>Оқу мен студенттік өмірге қатысты мақалалар.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card news reveal">
+            <div class="image-box news__image">
+              <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=80" alt="Дәптерге жазып отырған студент" loading="lazy">
+            </div>
+            <div class="news__body">
+              <span class="news__tag">Оқу</span>
+              <h3>Емтиханға қалай тиімді дайындалуға болады?</h3>
+              <p>Сессия алдында күйзеліссіз дайындалудың қарапайым жолдары.</p>
+              <p class="news__more" id="news-1" hidden>Тақырыптарды бірнеше күнге бөліңіз, өзіңізді сұрақтар арқылы тексеріңіз және ұйқыны қысқартпаңыз.</p>
+              <button class="link-btn" type="button" aria-expanded="false" aria-controls="news-1">Толығырақ</button>
+            </div>
+          </article>
+
+          <article class="card news reveal">
+            <div class="image-box news__image">
+              <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=80" alt="Кітапхана сөрелері" loading="lazy">
+            </div>
+            <div class="news__body">
+              <span class="news__tag">Ресурстар</span>
+              <h3>Кітапхананы толық пайдаланыңыз</h3>
+              <p>Университет кітапханасы тек кітап беретін орын емес.</p>
+              <p class="news__more" id="news-2" hidden>Кітапханашыдан электронды базаларға қолжетімділік, оқу залдары және семинарлар туралы сұраңыз.</p>
+              <button class="link-btn" type="button" aria-expanded="false" aria-controls="news-2">Толығырақ</button>
+            </div>
+          </article>
+
+          <article class="card news reveal">
+            <div class="image-box news__image">
+              <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=700&q=80" alt="Университет түлектері" loading="lazy">
+            </div>
+            <div class="news__body">
+              <span class="news__tag">Студенттік өмір</span>
+              <h3>Клубтарға қосылудың пайдасы</h3>
+              <p>Сабақтан тыс белсенділік жаңа достар мен тәжірибе береді.</p>
+              <p class="news__more" id="news-3" hidden>Дебат, волонтерлік немесе спорт үйірмесінің бірінен бастаңыз. Бұл көшбасшылық пен қарым-қатынас дағдыларын дамытады.</p>
+              <button class="link-btn" type="button" aria-expanded="false" aria-controls="news-3">Толығырақ</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--dark" id="contact">
+      <div class="container contact">
+        <div class="reveal">
+          <p class="badge">Байланыс</p>
+          <h2>Сұрағыңыз бар ма?</h2>
+          <p>Ұсыныс немесе сұрағыңызды жазыңыз.</p>
+
+          <h3 class="socials__title">Әлеуметтік желілер</h3>
+          <div class="socials">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://telegram.org/" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </div>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__group">
+            <label for="name">Атыңыз</label>
+            <input type="text" id="name" name="name" placeholder="Атыңызды жазыңыз" autocomplete="name" aria-describedby="nameError">
+            <small class="form__error" id="nameError" aria-live="polite"></small>
+          </div>
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" autocomplete="email" aria-describedby="emailError">
+            <small class="form__error" id="emailError" aria-live="polite"></small>
+          </div>
+          <div class="form__group">
+            <label for="message">Хабарлама</label>
+            <textarea id="message" name="message" rows="4" placeholder="Хабарламаңызды жазыңыз" aria-describedby="messageError"></textarea>
+            <small class="form__error" id="messageError" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Жіберу</button>
+          <p class="form__success" id="formSuccess" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#home" class="logo">🎓 STUDENT <span>HUB</span></a>
+        <p>Студенттерге арналған ақпараттық платформа.</p>
+      </div>
+      <nav class="footer__links" aria-label="Қосымша сілтемелер">
+        <a href="#about">Біз туралы</a>
+        <a href="#features">Мүмкіндіктер</a>
+        <a href="#news">Жаңалықтар</a>
+        <a href="#contact">Байланыс</a>
+      </nav>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> STUDENT HUB. Барлық құқықтар қорғалған.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Жоғарыға оралу">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
